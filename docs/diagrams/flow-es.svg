@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" font-family="Georgia, serif">
+  <rect width="760" height="200" fill="#f7f6f2"/>
+  <g fill="#ffffff" stroke="#111111" stroke-width="1.5">
+    <rect x="20" y="60" width="200" height="80" rx="6"/>
+    <rect x="280" y="60" width="200" height="80" rx="6"/>
+    <rect x="540" y="60" width="200" height="80" rx="6"/>
+  </g>
+  <g fill="#111111" font-size="16" text-anchor="middle">
+    <text x="120" y="95">Tu app en Java</text>
+    <text x="120" y="118" font-size="13">ChatModelExample</text>
+    <text x="380" y="95">AnthropicChatModel</text>
+    <text x="380" y="118" font-size="13">LangChain4j 1.24.1</text>
+    <text x="640" y="95">API de Claude</text>
+    <text x="640" y="118" font-size="13">claude-haiku-5-5</text>
+  </g>
+  <g stroke="#111111" stroke-width="1.5" fill="#111111">
+    <line x1="220" y1="100" x2="278" y2="100"/>
+    <line x1="480" y1="100" x2="538" y2="100"/>
+  </g>
+  <text x="380" y="30" text-anchor="middle" font-size="14" fill="#5c5c5c">1. chat(prompt) → 2. petición HTTPS → 3. texto de respuesta</text>
+</svg>
